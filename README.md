@@ -59,3 +59,5 @@ Based in Brazil. 🇧🇷
 I am open to collaborations that value substance over hype.
 
 If you’re building something meaningful, let’s talk.
+
+[![alexbritodev's GitHub achievements](https://gitshine.com/card/alexbritodev?layout=achievements)](https://gitshine.com/achievements/alexbritodev)
